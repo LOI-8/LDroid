@@ -1,0 +1,22 @@
+Categories:
+  - System
+  - Theming
+License: Unknown
+WebSite: ""
+SourceCode: ""
+IssueTracker: ""
+
+Name: LLauncher Retro
+Summary: Lanceur Android au style rétro
+Description: |
+  LLauncher Retro est un lanceur Android au style rétro.
+
+  * Écran d’accueil simple avec liste d’applications.
+  * Style visuel rétro.
+  * Android 2.3.3+ (minSdk 10).
+
+AntiFeatures: []
+AutoUpdateMode: None
+UpdateCheckMode: None
+CurrentVersion: "1.1"
+CurrentVersionCode: 2
