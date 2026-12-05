@@ -1,0 +1,24 @@
+---
+# Copier vers config.yml et adapter les valeurs. NE PAS COMMIT config.yml.
+repo_name: LDroid
+repo_description: "LDroid — dépôt F-Droid communautaire (apps revues)."
+repo_url: https://loi-8.github.io/LDroid/repo
+repo_icon: fdroid-icon.png
+
+archive_name: LDroid Archive
+archive_description: "Archive des anciennes versions LDroid."
+archive_url: https://loi-8.github.io/LDroid/archive
+archive_icon: fdroid-icon.png
+
+# Keystore local (garder hors Git)
+keystore: keystore.p12
+keystorepass: CHANGER_MOI
+keypass: CHANGER_MOI
+repo_keyalias: ldroidrepo
+keydname: CN=LDroid Repo, OU=LDroid, O=LOI-8, C=FR
+
+sdk_path: /path/to/android-sdk
+build_tools: "35.0.0"
+
+# Laisser vide pour un repo d'APK déjà construits (pas de build serveur)
+gradle: gradle

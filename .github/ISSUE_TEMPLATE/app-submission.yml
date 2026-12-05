@@ -1,0 +1,55 @@
+name: "Proposer une application"
+description: "Soumettre une application Android au dépôt LDroid"
+title: "[App] <nom de l'app> - <applicationId>"
+labels: ["submission"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Nom de l'application
+      placeholder: "MobOS Launcher"
+    validations:
+      required: true
+  - type: input
+    id: appid
+    attributes:
+      label: Application ID
+      placeholder: "com.example.app"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Dépôt source (URL)
+      placeholder: "https://github.com/..."
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: Licence
+      placeholder: "MIT / GPL-3.0-only / Apache-2.0 ..."
+    validations:
+      required: true
+  - type: input
+    id: apk
+    attributes:
+      label: Lien APK / Release
+      placeholder: "URL vers l'APK ou la release"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes (permissions sensibles, trackers, particularités)
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Engagements
+      options:
+        - label: "L'app est légale, sans malware, et je suis l'auteur ou j'ai l'autorisation de la distribuer."
+          required: true
+        - label: "Le code source et la licence sont publics."
+          required: true
+        - label: "J'accepte la revue manuelle avant publication."
+          required: true

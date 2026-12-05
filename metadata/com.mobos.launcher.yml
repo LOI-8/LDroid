@@ -1,0 +1,30 @@
+Categories:
+  - System
+  - Theming
+License: MIT
+AuthorName: MobiUI
+AuthorWebSite: https://github.com/MobiUI
+WebSite: https://github.com/MobiUI/MobOS-Launcher
+SourceCode: https://github.com/MobiUI/MobOS-Launcher
+IssueTracker: https://github.com/MobiUI/MobOS-Launcher/issues
+Changelog: https://github.com/MobiUI/MobOS-Launcher/releases
+
+Name: MobOS Launcher
+Summary: Lanceur Android minimal, sans widgets ni recherche sur l’accueil
+Description: |
+  MobOS est un lanceur Android simple et léger, pensé pour un écran d’accueil calme.
+
+  Fonctionnalités :
+  * Accueil minimal : horloge/date, dock et fond d’écran. Aucun widget, aucune recherche.
+  * Tiroir d’applications ouvert d’un geste vers le haut, dans le même écran.
+  * Dock personnalisable (appui long sur un emplacement).
+  * Favoris et recherche dans le tiroir uniquement.
+  * Pack d’icônes MobOS local avec plusieurs palettes.
+  * Réglages : fonds, styles d’icônes, heure/date, réinitialisation.
+  * Aucune collecte de données, aucune publicité.
+
+AntiFeatures: []
+AutoUpdateMode: None
+UpdateCheckMode: None
+CurrentVersion: 1.0-alpha.3
+CurrentVersionCode: 3

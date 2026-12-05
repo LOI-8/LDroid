@@ -1,0 +1,22 @@
+# Secrets / clés (NE JAMAIS COMMIT)
+config.yml
+config.py
+keystore.p12
+*.keystore
+*.jks
+*.pem
+*.key
+*.p12
+
+# Généré par fdroidserver
+/tmp/
+/build/
+/unsigned/
+/signed/
+/logs/
+/srclibs/
+fdroid-icon.png
+
+# OS
+.DS_Store
+Thumbs.db
