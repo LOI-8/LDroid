@@ -1,19 +1,26 @@
-Categories:
+﻿Categories:
   - System
   - Theming
 License: Unknown
-WebSite: ""
-SourceCode: ""
-IssueTracker: ""
+WebSite: https://github.com/lmoi-officielle/LLauncher-Retro-Edition-
+SourceCode: https://github.com/lmoi-officielle/LLauncher-Retro-Edition-
+IssueTracker: https://github.com/lmoi-officielle/LLauncher-Retro-Edition-/issues
+Changelog: https://github.com/lmoi-officielle/LLauncher-Retro-Edition-/releases
 
 Name: LLauncher Retro
 Summary: Lanceur Android au style rétro
 Description: |
   LLauncher Retro est un lanceur Android au style rétro.
 
-  * Écran d’accueil simple avec liste d’applications.
+  * Écran d'accueil simple avec liste d'applications.
   * Style visuel rétro.
+  * Écran de verrouillage rétro (S2 / S3) adapté au thème/fond actif.
   * Android 10+ (minSdk 29).
+
+  Changelog :
+  * v2.0 (versionCode 5) : écran de verrouillage rétro (Galaxy S2 / S3) avec heure/date, déverrouillage par glissement (S2), effet ondulation (S3), déclenchement au réveil (ACTION_SCREEN_ON/OFF).
+  * v1.3 (versionCode 4) : mise à jour de l'application.
+  * v1.1 (versionCode 2) : version initiale publiée.
 
 AntiFeatures: []
 AutoUpdateMode: None
